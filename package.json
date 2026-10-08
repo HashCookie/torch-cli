@@ -1,0 +1,16 @@
+{
+  "name": "torchpark",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "查询账户、电费、水费和房租账单的命令行。",
+  "bin": {
+    "torchpark": "./bin/torchpark.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

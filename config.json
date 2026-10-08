@@ -1,0 +1,11 @@
+{
+  "park_base": "https://zh.xmtorch.cn",
+  "apt_base": "https://gyl-platform.xmtorch.cn",
+  "apt_origin": "https://gyl-microapp.xmtorch.cn",
+  "user_agent": "SmartGarden/1.3.3 (iPhone; iOS 17.0; Scale/3.00)",
+  "device_type": "iphone",
+  "app_version": "1.3.3",
+  "area_id": "1",
+  "park_id": "1",
+  "rsa_public_key_pem": ""
+}
